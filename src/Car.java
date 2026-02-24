@@ -10,4 +10,10 @@ public class Car {
     public void brake(int decrement) {
         speed -= decrement;
     }
+    @Override
+    public String toString() {
+        return "Brand:" + brand + ",Color:" + color + ",Speed:" + speed;
+    }
 }
+
+// Note - This class Car is the blueprint which can be used to make as many cars as possible.
